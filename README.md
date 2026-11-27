@@ -1,6 +1,6 @@
 # PlanForge — Windows installers
 
-PlanForge is a construction planning workbench by Planning Engineer FZE: from a bill of quantities to a logic-linked, resource-loaded Primavera P6 baseline, with progress updates, schedule health checks and reports.
+PlanForge is a construction planning workbench by Planning Engineer Hamza Qayyum: from a bill of quantities to a logic-linked, resource-loaded Primavera P6 baseline, with progress updates, schedule health checks and reports.
 
 This repository holds **installers only** (no source code). Installed copies of PlanForge update themselves from here.
 
